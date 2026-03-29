@@ -1,0 +1,158 @@
+<!--Student Name: Shanoya Bailey-->
+<!--Student ID NUMBER: 2405426-->
+<!--Tutorial Teacher: Mrs. Badhika-->
+<!--TUTORIAL DATE: Fridays, 5pm-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Checkout</title>
+        <!--CSS styling-->
+        <link rel="stylesheet" href="/Style.css/main.css"
+        <link rel="stylesheet" href="/Style.css/cartstyle.css">
+        <!--Font Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface|Poppins">
+        <!--Icon Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <script src="https://kit.fontawesome.com/6b16fbd671.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <br>
+        <br>
+        <!--Header-->
+        <nav>
+            <header>
+                <!--Logo of Library-->
+                <div id="logo">
+                    <a href="#Home" target="_self">
+                        <img src="/Assets/logo.jpg" alt="Logo of HD Studio">
+                    </a>
+                </div>
+                <div id="head-nav">
+                    <a href="/Codes/index.html" target="_self" id="header"><i class="fa-solid fa-house"></i> Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/product.html" target="_self" id="header">Media</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/about.html" target="_self" id="header">About Us</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/signin.html" target="_self" id="header">Signin</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/cart.html" target="_self" id="header"><i class="fa-solid fa-cart-arrow-down"></i> Cart</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/login.html" target="_self" id="header"><i class="fa-solid fa-user"></i> Login</a>
+                </div>
+            </header>
+        </nav>
+        <br>
+        <br>
+        <br>
+        <h1>Checkout</h1>
+        <!--Checkout info and steps-->
+        <section>
+            <div>
+                <h3>Secure Checkout</h3>
+                <p>Complete your purchase by providing your shipping and payment details. Once the transaction is confirmed, your selected multimedia resources will be added to your digital library.
+                </p>
+                <p>Checkout Steps</p>
+                <ol>
+                    <li>Review your selected items</li>
+                    <li>Enter your shipping information</li>
+                    <li>Confirm payment details</li>
+                    <li>Submit your order</li>
+                </ol>
+                <p>After confirmation, users will receive instant access to their purchased digital content.</p>
+            </div>
+        </section>
+        <!--Order Summary-->
+        <h2>Order Summary</h2>
+        <table border="1" width="100%">
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="checkoutBody"></tbody>
+        </table>
+
+        <h3 id=""checkoutTotal></h3>
+        <hr>
+
+        <!--Payment Form-->
+        <h2>Billing Details</h2>
+        <form onsubmit="processCheckout(event)">
+            <label>Full Name:</label><br>
+            <input type="text" id="name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" id="email"><br><br>
+
+            <label>Address:</label><br>
+            <input type="text" id="address"><br><br>
+
+            <label>Card Number:</label><br>
+            <input type="text" id="card"><br><br>
+
+            <label>CVV:</label><br>
+            <input type="text" id="cvv"><br><br>
+
+            <button type="submit">Confirm Purchase</button>
+            <button type="button" onclick="cancelCheckout()">Cancel</button>
+        </form>
+        <br>
+        <br>
+        <!--Footer Section-->
+        <footer id="footer">
+            <div class="footer-top">
+                <h3><i class="fa-solid fa-flag"></i> Go Make Something Awesome</h3>
+                <p>
+                    Husky Digital Studio is your multimedia hub for books, audio, and digital content.
+                    Built for learners, readers, and creators everywhere.
+                </p>
+            </div>
+
+            <div class="footer-container">
+                <!-- COLUMN 1 -->
+                <div class="footer-col">
+                    <h4>HD Studio</h4>
+                    <p><a href="/Codes/product ebooks.html">Web Library</a></p>
+                    <p><a href="/Codes/product audio.html">Audio Hub</a></p>
+                </div>
+
+                <!-- COLUMN 2 -->
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <p><a href="#">Download</a></p>
+                    <p><a href="#">Updates</a></p>
+                    <p><a href="#">All Media</a></p>
+                    <p><a href="#">Requests</a></p>
+                </div>
+
+                <!-- COLUMN 3 -->
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <p><a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a></p>
+                    <p><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></p>
+                    <p><a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a></p>
+                </div>
+
+                <!-- COLUMN 4 -->
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <p><a href="mailto:2405426@utech.edu.jm">Support</a></p>
+                    <p><a href="/Codes/about.html">Contact Us</a></p>
+                    <p><a href="#">Troubleshooting</a></p>
+                    <p><a href="#">Status</a></p>
+                </div>
+            </div>
+
+            <!-- BOTTOM BAR -->
+            <div class="footer-bottom">
+                <p>
+                    License &nbsp;&nbsp; Terms of Service &nbsp;&nbsp; Privacy Policy &nbsp;&nbsp; Refunds
+                </p>
+                <p>© 2026 HD Studio</p>
+            </div>
+        </footer>
+        <script src="/Style.css/checkoutjavascript.js"></script>
+    </body>
+</html>

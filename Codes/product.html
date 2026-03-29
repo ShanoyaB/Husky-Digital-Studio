@@ -1,0 +1,329 @@
+<!--Student Name: Shanoya Bailey-->
+<!--Student ID NUMBER: 2405426-->
+<!--Tutorial Teacher: Mrs. Badhika-->
+<!--TUTORIAL DATE: Fridays, 5pm-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>HD Studio - Product</title>
+        <!--CSS styling-->
+        <link rel="stylesheet" href="/Style.css/productstyle.css">
+        <!--Font Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface|Poppins">
+        <!--Icon Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <script src="https://kit.fontawesome.com/6b16fbd671.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+       <br>
+        <br>
+        <!--Header-->
+        <nav>
+            <header>
+                <!--Logo of Library-->
+                <div id="logo">
+                    <a href="#Home" target="_self">
+                        <img src="/Assets/logo.jpg" alt="Logo of HD Studio">
+                    </a>
+                </div>
+                <div id="head-nav">
+                    <a href="/Codes/index.html" target="_self" id="header"><i class="fa-solid fa-house"></i> Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/product.html" target="_self" id="header">Media</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/about.html" target="_self" id="header">About Us</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/signin.html" target="_self" id="header">Signin</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/cart.html" target="_self" id="header"><i class="fa-solid fa-cart-arrow-down"></i> Cart</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/login.html" target="_self" id="header"><i class="fa-solid fa-user"></i> Login</a>
+                </div>
+            </header>
+        </nav>
+
+        <div class="banner">
+            <img src="/Assets/library5.jpg" alt="Decoration">
+        </div> <br><br><br>
+        <div class="product-intro">
+            <h1 id="PRODUCT">MEDIA</h1>
+        </div>
+        <hr style="align-items: center;" color="white" width="10%">
+        <section class="product">
+            <div id="pn1"><a href="#ebooks"><h2>Ebooks</h2></a></div>
+            <div id="pn2"><a href="#audio"><h2>Audio</h2></a></div>
+        </section>
+        <hr style="align-items: center;" color="white" width="10%">
+        <br><br>
+        <!--Slideshow here-->
+        <section class="product-section">
+            <div id="product-content">
+                <h2>Our Best Collection</h2>
+            </div>
+            <div class="product-slideshow">
+                <!--Book1 of shlideshow-->
+                <div class="mySlides fade">
+                    <div class="image-box">
+                        <div class="numbertext">1 / 3</div>
+                        <img src="/Assets/book-cover3.jpg" alt="Book Cover" style="height:60%; width:fit-content;">
+                    </div>
+                    <div class="title-box">Title: Always Isn't Forever</div>
+                    <br>
+                </div>
+                <!--Book2 of shlideshow-->
+                <div class="mySlides fade">
+                    <div class="image-box">
+                        <div class="numbertext">2 / 3</div>
+                        <img src="/Assets/book-cover2.jpg" alt="Book Cover">
+                    </div>
+                    <div class="title-box">Title: Given To The Sea </div>
+                    <br>
+                </div>
+                <!--Book3 of shlideshow-->
+                <div class="mySlides fade">
+                    <div class="image-box">
+                        <div class="numbertext">3 / 3</div>
+                        <img src="/Assets/book-cover12.png" alt="Book Cover">
+                    </div>
+                    <div class="title-box">Title: The Storm</div>
+                    <br>
+                </div>
+                <a class="prev" onclick="plusSlides(-1)">❮</a>
+                <a class="next" onclick="plusSlides(1)">❯</a>
+            </div>
+
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span> 
+                <span class="dot" onclick="currentSlide(2)"></span> 
+                <span class="dot" onclick="currentSlide(3)"></span> 
+            </div>
+            <br>
+        </section>
+        <br><br><br>
+        <main>
+            <!--Ebooks Section-->
+            <hr style="align-items: center;" color="cyan" width="30%">
+            <br><br>
+            <div id="product-content">
+                <h2 id="ebooks"><i class="fa-solid fa-book"></i> EBOOKS</h2>
+            </div>
+            <br><br>
+            <hr>
+            <div class="product-grid">
+                <!--FREE BOOK -->
+                <div class="product-card">
+                    <img class="romance" src="/Assets/book-cover12.png" alt="Book cover3">
+                    <h3>The Storm</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reiciendis quod inventore voluptates adipisci illo. Est veritatis autem ipsa. Voluptatem ex cupiditate saepe, doloribus consectetur in fuga quis debitis deleniti ut ducimus suscipit laborum dolorum quos! Soluta expedita ipsa exercitationem ad non quae necessitatibus dolorum mollitia distinctio! Cum debitis illo tempore enim, voluptas aliquam! Quasi optio eius consequatur consequuntur dolorum. Necessitatibus?</p>
+                    <p class="price free">FREE</p>
+                    <button onclick="readBook('The Storm')">
+                        <i class="fa-solid fa-book"></i> Read
+                    </button>
+                </div>
+                
+                <!--PAID BOOK -->
+                <div class="product-card">
+                    <img class="romance" src="/Assets/book-cover5.jpg" alt="Book cover3">
+                    <h3>Iced Kissed</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reiciendis quod inventore voluptates adipisci illo. Est veritatis autem ipsa. Voluptatem ex cupiditate saepe, doloribus consectetur in fuga quis debitis deleniti ut ducimus suscipit laborum dolorum quos! Soluta expedita ipsa exercitationem ad non quae necessitatibus dolorum mollitia distinctio! Cum debitis illo tempore enim, voluptas aliquam! Quasi optio eius consequatur consequuntur dolorum. Necessitatibus?</p>
+                    <p class="price">$1250</p>
+                    <button onclick="addToCart('Ice Kissed', 'Book', 1250)">
+                        <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                    </button>
+                    <button onclick="goToCart('Ice Kissed')"><i class="fa-solid fa-arrow-right"></i>Go to Cart</button>
+                </div>
+
+                <!--PAID BOOK -->
+                <div class="product-card">
+                    <img class="romance" src="/Assets/book-cover7.jpg" alt="Book cover3">
+                    <h3>Smoke and Scar</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Reiciendis quod inventore voluptates adipisci illo. Est veritatis autem ipsa. Voluptatem ex cupiditate saepe, doloribus consectetur in fuga quis debitis deleniti ut ducimus suscipit laborum dolorum quos! Soluta expedita ipsa exercitationem ad non quae necessitatibus dolorum mollitia distinctio! Cum debitis illo tempore enim, voluptas aliquam! Quasi optio eius consequatur consequuntur dolorum. Necessitatibus?</p>
+                    <p class="price">$1400</p>
+                    <button onclick="addToCart('Smoke and Scar', 'Book', 1400)">
+                       <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                    </button>
+                    <button onclick="goToCart('Smoked and Scar')"><i class="fa-solid fa-arrow-right"></i>Go to Cart</button>
+                </div>
+            </div>
+            <!--Button to view more books-->
+            <center>
+                <button style="font-size:200%;"><a href="/Codes/product ebooks.html" target="_self"> Explore More</a></button>
+            </center>
+            <br><br><br><br>
+            <!--Audio section-->
+            <hr style="align-items: center;" color="cyan" width="50%">
+            <br><br>
+            <div id="product-content">
+                <h2 id="audio"><i class="fa-solid fa-music"></i> AUDIO</h2>
+            </div>
+            <br><br>
+            <hr>
+            <!--Audio Section-->
+            <section class="product-grid-audio">
+                <!-- FREE AUDIO -->
+                <div class="product-card-audio">
+                    <img class="romance" src="/Assets/book-cover12.png" alt="Book cover1">
+                    <h3>The Storm</h3>
+                    <!--Audio soundwaves-->
+                    <div class="container-audio">
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                        <div class="colum1">
+                            <div class="row"></div>
+                        </div>
+                    </div>
+                    <p class="price free">FREE</p>
+
+                    <audio id="audio-Study Sounds" controls>
+                        <source src="/Assets/Chapter 1.mp3" type="audio/mpeg">
+                    </audio>
+
+                    <p class="status unlocked"><i class="fa-solid fa-unlock"></i>Available</p>
+                </div>
+
+                <!--PAID AUDIO -->
+                <div class="product-card-audio">
+                    <img class="romance" src="/Assets/book-cover7.jpg" alt="Book cover3">
+                    <h3>Smoke and Scar</h3>
+                    <p class="price">$1400</p>
+
+                    <audio id="audio-" controls disabled>
+                        <source src="">
+                    </audio>
+
+                    <p id="lock-" class="status locked"><i class="fa-solid fa-lock"></i> Locked</p>
+
+                    <button onclick="unlockAudio('Smoke and Scar')">
+                        <i class="fa-solid fa-play"></i> Play
+                    </button>
+
+                    <button onclick="addToCart('Smoke and Scar', 'Audio', 1400)">
+                        <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                    </button>
+                     <button onclick="goToCart('Smoked and Scar')"><i class="fa-solid fa-arrow-right"></i>Go to Cart</button>
+                </div>
+            </section>
+            <!--Button to view more audio-->
+            <center>
+                <button style="font-size:200%;"><a href="/Codes/product audio.html" target="_self"> Explore More</a></button>
+            </center>
+        </main>
+        <br><br>
+        <!--Footer Section-->
+        <footer id="footer">
+            <div class="footer-top">
+                <h3><i class="fa-solid fa-flag"></i> Go Make Something Awesome</h3>
+                <p>
+                    Husky Digital Studio is your multimedia hub for books, audio, and digital content.
+                    Built for learners, readers, and creators everywhere.
+                </p>
+            </div>
+
+            <div class="footer-container">
+                <!-- COLUMN 1 -->
+                <div class="footer-col">
+                    <h4>HD Studio</h4>
+                    <p><a href="/Codes/product ebooks.html">Web Library</a></p>
+                    <p><a href="/Codes/product audio.html">Audio Hub</a></p>
+                </div>
+
+                <!-- COLUMN 2 -->
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <p><a href="#">Download</a></p>
+                    <p><a href="#">Updates</a></p>
+                    <p><a href="#">All Media</a></p>
+                    <p><a href="#">Requests</a></p>
+                </div>
+
+                <!-- COLUMN 3 -->
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <p><a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a></p>
+                    <p><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></p>
+                    <p><a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a></p>
+                </div>
+
+                <!-- COLUMN 4 -->
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <p><a href="mailto:2405426@utech.edu.jm">Support</a></p>
+                    <p><a href="/Codes/about.html">Contact Us</a></p>
+                    <p><a href="#">Troubleshooting</a></p>
+                    <p><a href="#">Status</a></p>
+                </div>
+            </div>
+
+            <!-- BOTTOM BAR -->
+            <div class="footer-bottom">
+                <p>
+                    License &nbsp;&nbsp; Terms of Service &nbsp;&nbsp; Privacy Policy &nbsp;&nbsp; Refunds
+                </p>
+                <p>© 2026 HD Studio</p>
+            </div>
+        </footer>
+        <script src="/Style.css/productjavascript.js"></script>
+    </body>
+</html>

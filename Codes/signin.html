@@ -1,0 +1,85 @@
+<!--Student Name: Shanoya Bailey-->
+<!--Student ID NUMBER: 2405426-->
+<!--Tutorial Teacher: Mrs. Badhika-->
+<!--TUTORIAL DATE: Fridays, 5pm-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Sign In</title>
+        <!--CSS styling-->
+        <link rel="stylesheet" href="/Style.css/main.css">
+        <link rel="stylesheet" href="/Style.css/siginin.css">
+        <!--Font Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface|Poppins">
+        <!--Icon Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <script src="https://kit.fontawesome.com/6b16fbd671.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <br>
+        <br>
+        <!--Header-->
+        <nav>
+            <header>
+                <!--Logo of Library-->
+                <div id="logo">
+                    <a href="#Home" target="_self">
+                        <img src="/Assets/logo.jpg" alt="Logo of HD Studio">
+                    </a>
+                </div>
+                <div id="head-nav">
+                    <a href="/Codes/index.html" target="_self" id="header"><i class="fa-solid fa-house"></i> Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/product.html" target="_self" id="header">Media</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/about.html" target="_self" id="header">About Us</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/signin.html" target="_self" id="header">Signin</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/cart.html" target="_self" id="header"><i class="fa-solid fa-cart-arrow-down"></i> Cart</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/login.html" target="_self" id="header"><i class="fa-solid fa-user"></i> Login</a>
+                </div>
+            </header>
+        </nav>
+        <br>
+        <br>
+        <br>
+        <main>
+            <form id="sigin-form"style="border:1px solid #ccc">
+                <div class="container">
+                    <h1>Sign Up</h1>
+                    <p>Please fill in this form to create an account.</p>
+                    <hr>
+
+                    <label for="name"><b>Name:</b></label>
+                    <input type="text" placeholder="Enter full name" name="name" required>
+
+                    <label for="email"><b>Email:</b></label>
+                    <input type="text" placeholder="Enter email" name="new-email" required>
+
+                    <label for="psw"><b>Password</b></label>
+                    <input type="password" placeholder="Enter Password" name="new-psw" required>
+
+                    <label for="psw"><b>ConfirmPassword</b></label>
+                    <input type="password" placeholder="Confirm Password" name="confirm-psw" required>
+
+                    <label for="interest"><b>Interest</b></label>
+                    <input type="text" placeholder="Enter interest" name="interest">
+
+                    <label for="phone"><b>Contact Info:</b></label>
+                    <input type="text" placeholder="Enter phone number" name="phone" required>
+                    
+                    <label>
+                    <input type="checkbox" checked="checked" name="remember" style="margin-bottom:15px"> Remember me
+                    </label>
+                    
+                    <div class="clearfix">
+                    <button type="button" class="cancelbtn">Cancel</button>
+                    <button type="submit" class="signupbtn">Sign Up</button>
+                    </div>
+                </div>
+            </form>
+        </main>
+        <br>
+        <br>
+        <script src="/Style.css/sigin.js"></script>
+    </body>
+</html>

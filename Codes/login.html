@@ -1,0 +1,72 @@
+<!--Student Name: Shanoya Bailey-->
+<!--Student ID NUMBER: 2405426-->
+<!--Tutorial Teacher: Mrs. Badhika-->
+<!--TUTORIAL DATE: Fridays, 5pm-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Login</title>
+        <!--CSS styling-->
+        <link rel="stylesheet" href="/Style.css/main.css">
+        <link rel="stylesheet" href="/Style.css/login.css">
+        <!--Font Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface|Poppins">
+        <!--Icon Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <script src="https://kit.fontawesome.com/6b16fbd671.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <br>
+        <br>
+        <!--Header-->
+        <nav>
+            <header>
+                <!--Logo of Library-->
+                <div id="logo">
+                    <a href="#Home" target="_self">
+                        <img src="/Assets/logo.jpg" alt="Logo of HD Studio">
+                    </a>
+                </div>
+                <div id="head-nav">
+                    <a href="/Codes/index.html" target="_self" id="header"><i class="fa-solid fa-house"></i> Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/product.html" target="_self" id="header">Media</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/about.html" target="_self" id="header">About Us</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/signin.html" target="_self" id="header">Signin</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/cart.html" target="_self" id="header"><i class="fa-solid fa-cart-arrow-down"></i> Cart</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/login.html" target="_self" id="header"><i class="fa-solid fa-user"></i> Login</a>
+                </div>
+            </header>
+        </nav>
+        <br>
+        <br>
+        <br>
+        <form id="login-form">
+            <div class="imgcontainer">
+                <img src="/Assets/logo.jpg" alt="Logo" class="avatar">
+            </div>
+
+            <div class="container">
+                <label for="email"><b>Username</b></label>
+                <input type="text" placeholder="Enter email" name="email" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" placeholder="Enter Password" name="psw" required>
+
+                <button type="submit">Login</button>
+                <label>
+                <input type="checkbox" checked="checked" name="remember"> Remember me
+                </label>
+            </div>
+
+            <div class="container2">
+                <button type="button" class="cancelbtn">Cancel</button>
+                <span class="psw">Forgot <a href="#">password?</a></span>
+            </div>
+        </form>
+        <br>
+        <br>
+        <script src="/Style.css/login.js"></script>
+    </body>
+</html>

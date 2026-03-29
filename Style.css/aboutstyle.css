@@ -1,0 +1,114 @@
+/* Full-width banner */
+.banner{
+    width:99vw;        /* full viewport width */
+    height:400px;       /* adjust height as needed */
+    overflow:hidden;
+}
+
+/* Image fills entire banner */
+.banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;   /* fills without distortion */
+    display:block;
+}
+
+/*==================
+    Main Section
+===================*/
+.about-intro {
+    text-align: center; 
+    padding:2%;
+    color:plum;
+    background-color: white;
+    font-size:200%;
+    /*font-family:;*/
+
+}
+/* CONTACT PAGE*/
+/* =====================
+   Text Cards
+===================== */
+.about-content1 {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 1%;
+    gap: 2%;
+    /*font-family:;*/
+}
+
+#ABOUT {
+    font-family: "Sofia", sans-serif;
+}
+
+#hc2  {
+    margin-top: 5%;
+    color: white;
+    text-align: center;
+    padding: 2%;
+    height: fit-content;
+    width: 50%;
+    
+}
+
+#hc3 img {
+    background-color: black;
+    width: 80%;
+    height:70%;
+    border-radius: 40%;
+}
+.about-content1 #p4, #p5 {
+    text-align: left;
+}
+#about-info {
+    background-color: lightgray; 
+    text-align: center; 
+    color:darkcyan; 
+    padding: 2%;
+    font-size:190%;
+    /*font-family:;*/
+}
+
+#student-info {
+    background-color: black; 
+    padding: 3%; 
+    margin-left: 28%;
+    width: fit-content;
+    font-size:200%;
+    /*font-family:;*/
+}
+#student-heading {
+    background-color: purple; 
+    padding:2%; 
+    align-content: center; 
+    font-size: 190%; 
+    font-style: italic; 
+    text-align: center;
+    font-family: "Sofia", sans-serif;
+}
+#mv-state {
+    box-shadow: 30px 30px cyan;
+    background-color: purple;
+    color: white;
+    padding: 2%;
+    font-size:150%;
+    /*font-family:;*/
+}
+#mv-state h4 {
+    font-family: "Sofia", sans-serif;
+}
+#contact-info {
+    margin-top: 6%;
+    box-shadow: 20px 20px 10px cyan;
+    border-radius: 30%;
+    background-color: purple;
+    color: white;
+    padding: 3%;
+    width: fit-content;
+    margin-left: 24%; 
+    font-size:140%;
+    /*font-family:;*/
+}
+#contact-info h4 {
+    font-family: "Sofia", sans-serif;
+}

@@ -1,0 +1,366 @@
+/*Body customization*/
+body {
+    background-color: #111827;
+    color: lightgray;
+    margin: 0%;
+    accent-color: cyan;
+    font-family: Poppins, sans-serif;
+}
+nav header a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+}
+nav header a:hover {
+    color: cyan;
+}
+
+header {
+    background-color: purple;
+    padding:10px;
+    font-family: "Sofia", sans-serif;
+    display: flex; 
+    flex-direction: row;
+    font-size: 190%;
+}
+#logo {
+    width: 23%;
+}
+#logo img {
+    width:20%; 
+    border-radius: 50%;
+}
+#head-nav {
+    margin-top: 2%;
+}
+
+/*Welcome section*/
+#welcome {
+    margin-top: 4%;
+    padding:2%;
+    width:100%;
+    background-color:plum;
+}
+#welcome h1 {
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    font-size: 500%;
+    font-family: "Sofia", sans-serif;
+    
+}
+
+/* Full-width banner */
+.banner{
+    width:99vw;        /* full viewport width */
+    height:400px;       /* adjust height as needed */
+    overflow:hidden;
+}
+
+/* Image fills entire banner */
+.banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;   /* fills without distortion */
+    display:block;
+}
+
+/* HERO SECTION */
+.hero{
+    display:flex;
+    width:100%;
+    margin-top:30px;
+}
+
+/* Image section */
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius: 4%;
+}
+
+/* Text panels */
+.hero-text{
+    flex:1;
+    background: #1F2937;
+    color:white;
+    /*font-family:;*/
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.hero-text h2{
+    font-size:38px;
+    margin:10px 0;
+    font-family: 'Abril Fatface', serif;
+}
+
+.small-title{
+    font-size:23px;
+    letter-spacing:1px;
+    /*font-family:;*/
+}
+
+.hero-text button{
+    margin-top:20px;
+    padding:10px 18px;
+    background:transparent;
+    border:1px solid purple;
+    color:white;
+    /*font-family:;*/
+    cursor:pointer;
+}
+
+.hero-text button:hover{
+    background: purple;
+    color: cyan;
+}
+
+/*Home content*/
+.home-content {
+    display: grid;
+    grid-template-columns: 50% 50% 0%;
+    gap: 5%;
+    margin-top: 12%;
+    margin-left: 5%;
+}
+
+/*=================
+    Home content section
+================*/
+.HC {
+    border-color: purple;
+    border-style:solid;
+    text-align: center;
+    background-image: url(/Assets/books.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:white;
+    padding: 2%;
+}
+
+#hc-heading {
+    font-size: 200%; /*font-family:; color:;*/
+    text-shadow: 2px 2px 5px purple;
+}
+#intro-box1 {
+    font-size: 170%;
+}
+
+.hc-table {
+    text-align: left;
+    font-size: 160%;
+    /*font-family:;*/
+    padding: 3%;
+    border-color: purple;
+    border-style:solid;
+    width:50%;
+    grid-column-end: span 2; /* will span two lines, therefore covering two tracks */
+    grid-row-end: span 3; /* will span two lines, therefore covering two tracks */
+}
+
+/*Slideshow Section*/
+.Announcement h2 {
+    text-align: center;
+    font-size: 200%;
+    color: white;
+    font-family: "Sofia", sans-serif;
+    background-color: rgba(128, 0, 128, 0.284);
+    padding: 4%;
+    margin-top: 3%;
+}
+.Announcement p {
+    text-align: center;
+    color: white;
+    font-size: 140%;
+    /*font-family:; color:;*/
+}
+
+* {box-sizing: border-box}
+.mySlides img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Slideshow container */
+.slideshow-container {
+    max-width: 1000px;
+    position:relative;
+    margin: 40px auto; /* centers horizontally */
+}
+
+/* Next & previous buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+/* Position the "next button" to the right */
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+/* On hover, add a black background color with a little bit see-through */
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+/* Caption text */
+.text {
+    color: #f2f2f2;
+    font-size: 15px;
+    padding: 8px 12px;
+    position: absolute;
+    bottom: 8px;
+    width: 100%;
+    text-align: center;
+    background-color: #111827;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+    color: #f2f2f2;
+    font-size: 12px;
+    /*font-family:;*/
+    padding: 8px 12px;
+    position: absolute;
+    top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+    background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+@keyframes fade {
+    from {opacity: .4} 
+    to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+    .prev, .next,.text {font-size: 11px}
+}
+
+/* =====================
+   Buttons (Hover Effect)
+===================== */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+button {
+    align-self:center;
+    padding: 1% 10%;
+    font-size: 140%;
+    background-color: plum;
+    color: white;
+    border: none;
+    border-radius: 9%;
+    transition: background-color 0.3s, transform 0.3s;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button:hover {
+    background-color: cyan;
+    transform: scale(1.05);
+}
+
+/*=================
+    Footer
+===============*/
+/* FOOTER MAIN */
+#footer {
+    background: purple;
+    color: #fff;
+    padding: 40px 60px;
+    font-family: Poppins, sans-serif;
+    font-size: 160%;
+}
+
+/* TOP TEXT */
+.footer-top h3 {
+    margin-bottom: 10px;
+}
+
+.footer-top p {
+    max-width: 700px;
+    font-size: 20px;
+    color: white;
+}
+
+/* GRID LAYOUT */
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* COLUMNS */
+.footer-col h4 {
+    margin-bottom: 10px;
+}
+
+.footer-col p {
+    margin: 6px 0;
+}
+
+.footer-col a {
+    color: #ccc;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.footer-col a:hover {
+    color: #fff;
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    border-top: 1px solid #555;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #ccc;
+}

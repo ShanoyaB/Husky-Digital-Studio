@@ -1,0 +1,104 @@
+body {
+    background-color: #111827;
+    color: lightgray;
+    margin: 0%;
+    accent-color: cyan;
+    font-family: Poppins, sans-serif;
+}
+nav header a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: bold;
+}
+nav header a:hover {
+    color: cyan;
+}
+
+header {
+    background-color: purple;
+    padding:10px;
+    font-family: "Sofia", sans-serif;
+    display: flex; 
+    flex-direction: row;
+    font-size: 190%;
+}
+#logo {
+    width: 23%;
+}
+#logo img {
+    width:20%; 
+    border-radius: 50%;
+}
+#head-nav {
+    margin-top: 2%;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+button {
+    align-self:center;
+    padding: 1% 10%;
+    font-size: 150%;
+    background-color:#111827;
+    color: white;
+    border: none;
+    transition: background-color 0.3s, transform 0.3s;
+    font-family: "Sofia", sans-serif;
+}
+
+button:hover {
+    background-color: cyan;
+    transform: scale(1.05);
+    color:black;
+}
+
+/*=============
+    Cart Section
+==============*/
+.Cart-info h3{
+    background-color: white; 
+    color:purple;
+    padding: 3%;
+    text-align: center;
+    font-size:200%;
+    font-family: "Sofia", sans-serif;
+}
+
+#cart-card-info {
+    background-color: purple; 
+    color:white;
+    padding:2%; 
+    margin-left: 32%;
+    width:fit-content;
+    align-content: center; 
+    font-size: 130%; 
+    font-style: italic; 
+    /*font-family:;*/
+    text-align: left;
+}
+
+/*================
+    Cart Table 
+==================*/
+#cartTable {
+    font-size: 180%;
+    /*font-family: ;*/
+}
+#cartTable th {
+    background-color: purple;
+    color:white;
+    font-family: "Sofia", sans-serif;
+}
+#cartBody {
+    background-color: white;
+    color:black;
+}
+
+#summary {
+    font-size: 180%;
+    /*font-family: ;*/
+    color: white;
+    text-align: center;
+}

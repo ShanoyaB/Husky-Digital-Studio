@@ -1,0 +1,92 @@
+<!--Student Name: Shanoya Bailey-->
+<!--Student ID NUMBER: 2405426-->
+<!--Tutorial Teacher: Mrs. Badhika-->
+<!--TUTORIAL DATE: Fridays, 5pm-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>HD Studio - Cart</title>
+        <!--CSS styling-->
+        <link rel="stylesheet" href="/Style.css/cartstyle.css">
+        <!--Font Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Abril+Fatface|Poppins">
+        <!--Icon Family-->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+        <script src="https://kit.fontawesome.com/6b16fbd671.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <br>
+        <br>
+        <!--Header-->
+        <nav>
+            <header>
+                <!--Logo of Library-->
+                <div id="logo">
+                    <a href="#Home" target="_self">
+                        <img src="/Assets/logo.jpg" alt="Logo of HD Studio">
+                    </a>
+                </div>
+                <div id="head-nav">
+                    <a href="/Codes/index.html" target="_self" id="header"><i class="fa-solid fa-house"></i> Home</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/product.html" target="_self" id="header">Media</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/about.html" target="_self" id="header">About Us</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/signin.html" target="_self" id="header">Signin</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/cart.html" target="_self" id="header"><i class="fa-solid fa-cart-arrow-down"></i> Cart</a>&nbsp;&nbsp;&nbsp;&nbsp;
+                    <a href="/Codes/login.html" target="_self" id="header"><i class="fa-solid fa-user"></i> Login</a>
+                </div>
+            </header>
+        </nav>
+        <br>
+        <br>
+        <br>
+        <main>
+            <section class="Cart-info">
+                <!--User info-->
+                <h3>Your Shopping Cart</h3>
+                <div id="cart-card-info">
+                    <p>The shopping cart allows you to review the multimedia resources you selected before completing your purchase.
+                    <br><br>Here you can view:</p>
+                    <ul>
+                        <li>Product name</li>
+                        <li>Price</li>
+                        <li>Quantity</li>
+                        <li>Sub-total</li>
+                        <li>Discount (if applicable)</li>
+                        <li>Tax</li>
+                        <li>Total cost</li>
+                    </ul>
+                <p>Users may also update quantities, remove items, or proceed to checkout.</p>  
+                </div>
+            </section>
+            <br><br>
+            <section>
+                <!--Cart functionality here-->
+                <table border="1" width="100%" id="cartTable">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Type</th>
+                            <th>Price ($)</th>
+                            <th>Quantity</th>
+                            <th>Subtotal ($)</th>
+                            <th>Remove</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cartBody"></tbody>
+                </table>
+
+                <h3 id="summary"></h3>
+                <br>
+                <button onclick="clearCart()">Clear All</button>
+                <button onclick="goToCheckout()">Checkout</button>
+                <a href="/Codes/product.html"><button>Continue Shopping</button></a>
+            </section>
+        </main>
+        <br>
+        <br>
+        <br>
+        <script src="/Style.css/cartjavascript.js"></script>
+    </body>
+</html>
